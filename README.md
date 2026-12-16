@@ -1,4 +1,4 @@
-<img width="100%" src="./banner.svg" alt="TeamNinja999 · HTML, CSS and JavaScript">
+<img width="100%" src="./banner.webp" alt="TeamNinja999 · HTML, CSS and JavaScript">
 
 I build open-source tools for developers and designers. The tools below run in your browser, so your files and code stay on your device.
 
