@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
+  <title id="title">TeamNinja999</title>
+  <desc id="desc">A ninja with a mint scarf watches over a city at dusk. HTML, CSS and JavaScript.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0.95" y2="0.35">
+      <stop stop-color="#090f19"/><stop offset=".53" stop-color="#11182e"/><stop offset="1" stop-color="#3a2e66"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffdfac"/><stop offset=".48" stop-color="#ffa280"/><stop offset="1" stop-color="#e264a6"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#f792a2" stop-opacity=".6"/><stop offset="1" stop-color="#b073ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#c1deff" opacity=".14"/></pattern>
+    <pattern id="windows" width="26" height="32" patternUnits="userSpaceOnUse">
+      <path fill="#c6abff" d="M3 5h4v3H3zM17 18h4v3h-4z"/>
+    </pattern>
+    <path id="city" d="M494 288v-24h57v-22h19v-13h22v13h18v-29h42v20h27v-54h8v-13h29v13h8v30h22v-14h21v-40h37v62h33v-29h58v33h90v-38h47v10h23v-39h17v-13h14v13h13v45h14v-84h31v17h16v156z"/>
+    <path id="star" d="M0-8 1.7-2 8 0 1.7 2 0 8-1.7 2-8 0-1.7-2Z"/>
+    <clipPath id="frame"><rect width="1200" height="288" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <rect width="1200" height="288" fill="url(#sky)"/>
+    <rect width="1200" height="288" fill="url(#grid)"/>
+    <circle cx="953" cy="148" r="253" fill="url(#light)"/>
+    <circle cx="953" cy="148" r="106" fill="url(#sun)"/>
+    <g fill="#fff0dc">
+      <use xlink:href="#star" x="761" y="65"/><use xlink:href="#star" x="1104" y="90"/>
+      <use xlink:href="#star" transform="translate(676 120) scale(.6)"/><use xlink:href="#star" transform="translate(1126 36) scale(.6)"/>
+      <circle cx="812" cy="112" r="2"/><circle cx="695" cy="42" r="2"/><circle cx="1063" cy="47" r="2"/>
+      <circle cx="875" cy="28" r="1.6"/><circle cx="641" cy="83" r="1.5"/><circle cx="1171" cy="74" r="1.5"/>
+    </g>
+    <path fill="#483a76" d="m540 288 204-151 37 28 61-48 97 74 41-11 107-66 26 18 87-53v209Z"/>
+    <path fill="#312b56" d="m585 288 148-103 54 14 69-39 111 60 150-71 83 61v78Z"/>
+    <use xlink:href="#city" fill="#1a1b38"/><use xlink:href="#city" fill="url(#windows)" opacity=".52"/>
+    <path stroke="#181a33" stroke-width="3" d="M701 168v-36m421 10v-35m43 11V73"/>
+    <path fill="#0b1020" d="m680 288 167-48h20l91-24 106 24h16l120 32v16Z"/>
+    <path fill="none" stroke="#8470ab" stroke-width="3" d="m756 267 91-27h20l91-24 106 24h16l93 25"/>
+    <!-- Rooftop lookout -->
+    <g fill="#080e1c">
+      <path d="M939 166q-18 13-20 40l-24 12-9 14 48-8 21-18 27 20 43 5-5-11-25-11-15-43Z"/>
+      <path d="M929 171q-21 9-32 31l12 7 26-15 48 5 20 10 7-11q-10-18-34-28Z"/>
+      <rect x="900" y="76" width="112" height="103" rx="49"/>
+      <path fill="#222a46" d="M905 119q6-40 52-40 28 1 40 19-52-26-92 21Z"/>
+      <path fill="#252e49" d="M915 121q34 6 76 0c5 19-7 27-22 27h-32q-24-1-22-27Z"/>
+      <path fill="#bffff4" d="m925 129 20 4q-14 12-20-4Zm55 0-20 4q14 12 20-4Z"/>
+      <path fill="#34a6ad" d="M991 165c63-1 65-43 112-32-37 4-55 69-112 49Z"/>
+      <path fill="#73efde" d="M913 157q43 14 82-1c37-12 62-3 85 15-29-11-46-9-82 3q-57 18-85-17Z"/>
+    </g>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="58" y="146" fill="#f5f8ff" font-size="87" font-weight="800" letter-spacing="-4">TeamNinja<tspan fill="#73efde">999</tspan></text>
+      <g font-size="21" font-weight="600" text-anchor="middle">
+        <rect x="64" y="185" width="110" height="41" rx="10" fill="#352731"/><text x="119" y="213" fill="#ffb88f">HTML</text>
+        <rect x="187" y="185" width="90" height="41" rx="10" fill="#292644"/><text x="232" y="213" fill="#d2bcff">CSS</text>
+        <rect x="290" y="185" width="153" height="41" rx="10" fill="#1e332f"/><text x="366" y="213" fill="#bef592">JavaScript</text>
+      </g>
+    </g>
+  </g>
+</svg>
