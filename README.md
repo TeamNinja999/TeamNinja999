@@ -1,6 +1,8 @@
 <img width="100%" src="./banner.svg" alt="TeamNinja999 · HTML, CSS and JavaScript">
 
-I build open-source tools for developers and designers. All four run in your browser, so your files and code stay on your device.
+I build open-source tools for developers and designers. The tools below run in your browser, so your files and code stay on your device.
+
+## Featured Projects
 
 <table>
   <tr>
@@ -28,5 +30,9 @@ I build open-source tools for developers and designers. All four run in your bro
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/TeamNinja999?tab=repositories"><img src="./view-all.svg" width="214" alt="View All Projects →"></a>
+</p>
 
 **Have an idea?** Open an issue in the project’s repository and tell me what you’d like to do.
