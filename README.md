@@ -7,9 +7,9 @@ I build open-source tools for developers and designers. My projects run locally 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://teamninja999.github.io/RatioKit/"><img width="100%" src="./RatioKit.png" alt="RatioKit previewing a 16:9 image at 1280 by 720 pixels"></a>
-      <p><strong>RatioKit</strong> &middot; Calculate new image dimensions while keeping the same proportions.</p>
-      <a href="https://teamninja999.github.io/RatioKit/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/RatioKit">Source code</a>
+      <a href="https://teamninja999.github.io/ViewportDelta/"><img width="100%" src="./ViewportDelta.png" alt="ViewportDelta comparing two versions of the Node.js documentation in Firefox"></a>
+      <p><strong>ViewportDelta</strong> &middot; Compare page versions across browsers, screen sizes and themes.</p>
+      <a href="https://teamninja999.github.io/ViewportDelta/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/ViewportDelta">Source code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://teamninja999.github.io/PaletteLab/"><img width="100%" src="./PaletteLab.png" alt="PaletteLab extracting a color palette from a coastal scene"></a>
