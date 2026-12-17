@@ -24,9 +24,9 @@ I build open-source tools for developers and designers. My projects run locally 
       <a href="https://teamninja999.github.io/LayoutProof/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/LayoutProof">Source code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://teamninja999.github.io/RepoTree/"><img width="100%" src="./RepoTree.png" alt="RepoTree showing a folder and its Markdown directory tree"></a>
-      <p><strong>RepoTree</strong> &middot; Turn a folder into a Markdown tree for your README.</p>
-      <a href="https://teamninja999.github.io/RepoTree/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/RepoTree">Source code</a>
+      <a href="https://teamninja999.github.io/ReadmeProof/"><img width="100%" src="./ReadmeProof.png" alt="ReadmeProof finding broken README links and missing images"></a>
+      <p><strong>ReadmeProof</strong> &middot; Catch broken README links and missing images before you publish.</p>
+      <a href="https://teamninja999.github.io/ReadmeProof/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/ReadmeProof">Source code</a>
     </td>
   </tr>
 </table>
