@@ -4,16 +4,6 @@ I build open-source tools for developers and designers. My projects run locally 
 
 ## Featured Projects
 
-### [LayoutProof](https://github.com/TeamNinja999/LayoutProof)
-
-[![LayoutProof shows how a button that fits at 481px can overflow at 480px](https://raw.githubusercontent.com/TeamNinja999/LayoutProof/main/assets/preview.jpg)](https://teamninja999.github.io/LayoutProof/)
-
-See what breaks when a page gets one pixel narrower. Try the interactive demo, or scan your own site with the Windows app or CLI. LayoutProof highlights overflowing content, clipped text, overlapping labels and blocked buttons.
-
-**[Try the live demo ↗](https://teamninja999.github.io/LayoutProof/)** &nbsp;·&nbsp; **[Download for Windows](https://github.com/TeamNinja999/LayoutProof/releases/latest/download/LayoutProof-Windows-x64.msi)** &nbsp;·&nbsp; [Real website tests](https://github.com/TeamNinja999/LayoutProof/blob/main/docs/field-tests.md) &nbsp;·&nbsp; [Source code](https://github.com/TeamNinja999/LayoutProof)
-
-### More browser tools
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -29,9 +19,9 @@ See what breaks when a page gets one pixel narrower. Try the interactive demo, o
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://teamninja999.github.io/CodeFrame/"><img width="100%" src="./CodeFrame.png" alt="CodeFrame previewing a JavaScript snippet on a gradient"></a>
-      <p><strong>CodeFrame</strong> &middot; Style a code snippet and export a high-resolution PNG.</p>
-      <a href="https://teamninja999.github.io/CodeFrame/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/CodeFrame">Source code</a>
+      <a href="https://teamninja999.github.io/LayoutProof/"><img width="100%" src="./LayoutProof.png" alt="LayoutProof highlighting four layout issues at 480 pixels"></a>
+      <p><strong>LayoutProof</strong> &middot; Spot layout bugs across screen widths with marked screenshots.</p>
+      <a href="https://teamninja999.github.io/LayoutProof/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/LayoutProof">Source code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://teamninja999.github.io/RepoTree/"><img width="100%" src="./RepoTree.png" alt="RepoTree showing a folder and its Markdown directory tree"></a>
