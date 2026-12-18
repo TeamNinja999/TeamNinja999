@@ -12,7 +12,7 @@ I build open-source tools for developers and designers. My projects run locally 
       <a href="https://teamninja999.github.io/ViewportDelta/"><strong>Live demo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/ViewportDelta">Source code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/TeamNinja999/FolioSift"><img width="100%" src="./FolioSift.jpg" alt="FolioSift · Web content extraction"></a>
+      <a href="https://github.com/TeamNinja999/FolioSift"><img width="100%" src="./FolioSift-v0.3.0.png" alt="FolioSift v0.3.0 · Web content extraction"></a>
       <p><strong>FolioSift</strong> &middot; Extract article text from HTML with zero runtime dependencies.</p>
       <a href="https://github.com/TeamNinja999/FolioSift#install"><strong>Quick start ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/TeamNinja999/FolioSift">Source code</a>
     </td>
